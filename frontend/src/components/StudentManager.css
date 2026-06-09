@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.student-manager {
+  width: 95%;
+  max-width: 1300px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.student-manager h2,
+.student-manager h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+
+.student-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.1);
+  margin-bottom: 30px;
+}
+
+.student-form input {
+  flex: 1;
+  min-width: 220px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.student-form button {
+  padding: 12px 20px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.student-form button:hover {
+  background: #0056b3;
+}
+
+/* Attendance Section */
+
+.lecture-section {
+  background: white;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.1);
+}
+
+.lecture-section input,
+.lecture-section select {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.lecture-section button {
+  width: 100%;
+  padding: 12px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.lecture-section button:hover {
+  background: #0f7b0f;
+}
+
+/* Tables */
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.student-table th {
+  background: #007bff;
+  color: white;
+  padding: 12px;
+}
+
+.student-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.student-table tr:nth-child(even) {
+  background: #f5f5f5;
+}
+
+.student-table tr:hover {
+  background: #eef6ff;
+}
+
+/* Images */
+
+.student-table img {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #007bff;
+}
+
+/* Action Buttons */
+
+.student-table button {
+  margin: 3px;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.student-table button:first-child {
+  background: orange;
+  color: white;
+}
+
+.student-table button:last-child {
+  background: red;
+  color: white;
+}
+
+/* Attendance Results */
+
+.attendance-results {
+  margin-top: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.1);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .student-form {
+    flex-direction: column;
+  }
+
+  .student-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+}

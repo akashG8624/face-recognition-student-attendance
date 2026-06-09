@@ -1,0 +1,18 @@
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+
+# Build folders
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

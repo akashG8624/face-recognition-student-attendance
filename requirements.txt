@@ -1,0 +1,10 @@
+django
+djangorestframework
+django-cors-headers
+numpy
+opencv-python
+pillow
+cmake
+dlib
+face-recognition
+scikit-learn
